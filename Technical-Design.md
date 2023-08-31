@@ -59,3 +59,4 @@ Example:
 The class to describe the location of the actual file content (by `messageId`). Updating a file results in another file version (the original version will not be deleted unless the user does so with a special command).
 
 ### Diagram
+![diagram](https://i.imgur.com/wXqn9rW.png)
