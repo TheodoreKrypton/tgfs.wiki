@@ -1,1 +1,2 @@
-Welcome to the tgfs wiki!
+* [Overview](https://github.com/TheodoreKrypton/tgfs/wiki/Overview)
+* [Technical Design]()
