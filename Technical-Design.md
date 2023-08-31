@@ -1,6 +1,10 @@
 # Model
 
 ## Classes
+
+### Diagram
+![diagram](https://i.imgur.com/wXqn9rW.png)
+
 ### `TGFSMetadata` (`src/model/metadata.ts`)
 A global object to describe the folder structure and store the file indexes. The whole object content is serialized as JSON and stored as a pinned file in the Telegram channel.
 
@@ -57,6 +61,3 @@ Example:
 
 ### `TGFSFileVersion`
 The class to describe the location of the actual file content (by `messageId`). Updating a file results in another file version (the original version will not be deleted unless the user does so with a special command).
-
-### Diagram
-![diagram](https://i.imgur.com/wXqn9rW.png)
