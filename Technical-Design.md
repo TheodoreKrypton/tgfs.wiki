@@ -60,4 +60,4 @@ Example:
 ```
 
 ### `TGFSFileVersion`
-The class to describe the location of the actual file content (by `messageId`). Updating a file results in another file version (the original version will not be deleted unless the user does so with a special command).
+The class to describe the location of the actual file content (by `messageId`, means `https://t.me/channelId/messageId` should be the link to the file). Updating a file results in another file version (the original version will not be deleted unless the user does so with a special command).
